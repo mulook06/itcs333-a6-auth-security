@@ -29,3 +29,4 @@ function csrf_validate(?string $token): bool
     }
     return hash_equals($_SESSION['csrf_token'], $token);
 }
+

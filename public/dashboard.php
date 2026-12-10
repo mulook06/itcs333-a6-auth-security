@@ -19,3 +19,4 @@ $username = (string)($_SESSION['username'] ?? '');
   <p>Welcome. <?= htmlspecialchars($username, ENT_QUOTES, 'UTF-8') ?>. </p>
   <p><a href="logout.php">Logout</a></p>
 </body></html>
+
